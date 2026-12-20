@@ -1,4 +1,4 @@
-# TriSafe: Generating Realistic, Safety-Critical, and Solvable Test Cases for End-to-End Autonomous Driving via Ego-Motion Replacement
+# TriSafe: Rewriting Ego-Motion History for Realistic, Safety-Critical, and Solvable Test Cases in End-to-End Autonomous Driving
 
 <p align="center">
   <img src="image/Fig1.jpg" alt="TriSafe turns a naturalistic scenario into a riskier counterfactual test case" width="100%">
